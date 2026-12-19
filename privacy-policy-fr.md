@@ -19,7 +19,7 @@ L’application traite ces données sur votre appareil pour afficher l’histori
 
 Workout Kitchen conserve sur votre appareil les brouillons, les modèles enregistrés et les notes que vous y ajoutez, les réglages d’entraînement et vos préférences. L’application conserve également un suivi local des imports gratuits et de l’utilisation de l’essai Pro, comme les compteurs servant à afficher le bilan de l’essai. Lorsque vous ouvrez un fichier FIT ou ZWO, l’application le lit sur votre appareil pour prévisualiser ou construire la séance.
 
-Sur les appareils compatibles, les fonctionnalités facultatives d’Apple Intelligence utilisent le modèle d’Apple exécuté sur l’appareil pour interpréter des consignes d’entraînement ou rapprocher des observations dans un bilan. L’application traite sur votre appareil le texte saisi, vos précisions ou les observations nécessaires. Workout Kitchen ne transmet pas ces informations à Wonkrew, à ChatGPT ni à un autre service d’IA externe.
+Sur les appareils compatibles, les fonctionnalités facultatives d’Apple Intelligence utilisent le modèle d’Apple exécuté sur l’appareil pour interpréter des consignes d’entraînement ou rapprocher des observations dans un bilan. L’application traite sur votre appareil le texte saisi, vos précisions ou les observations nécessaires. Workout Kitchen ne transmet pas ces informations à Wonkrew ni à aucun service d’IA externe.
 
 Lorsque vous exportez un fichier, partagez un bilan ou le copiez, vous choisissez sa destination. L’application ou le service destinataire traite la copie selon sa propre politique de confidentialité.
 

@@ -19,7 +19,7 @@ The app processes this data on your device to show workout history and maps, com
 
 Workout Kitchen stores drafts, saved templates and any notes you add to them, training settings, and preferences on your device. It also keeps local records of free imports and Pro trial use, such as feature counts used to show a trial recap. When you open a FIT or ZWO file, the app reads it on your device to preview or build the workout.
 
-On compatible devices, optional Apple Intelligence features use Apple's on-device model to interpret workout instructions or connect observations in a workout recap. The app processes the text you enter, your clarifications, or the workout observations it needs on your device. Workout Kitchen does not send this information to Wonkrew, ChatGPT, or another external AI service.
+On compatible devices, optional Apple Intelligence features use Apple's on-device model to interpret workout instructions or connect observations in a workout recap. The app processes the text you enter, your clarifications, or the workout observations it needs on your device. Workout Kitchen does not send this information to Wonkrew or any external AI service.
 
 If you export a file or share or copy a workout summary, you choose where it goes. The destination app or service handles the copy under its own privacy policy.
 
